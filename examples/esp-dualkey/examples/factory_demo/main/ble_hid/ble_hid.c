@@ -123,7 +123,7 @@ esp_err_t ble_hid_init(void)
     }
 
     char device_name[32] = {0};
-    snprintf(device_name, sizeof(device_name), "DualKey_%02X%02X", mac[4], mac[5]);
+    snprintf(device_name, sizeof(device_name), "DualKey_BHD");
     ret = esp_hid_ble_gap_adv_init(ESP_HID_APPEARANCE_KEYBOARD, device_name);
     ESP_ERROR_CHECK(ret);
 

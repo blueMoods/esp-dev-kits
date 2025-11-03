@@ -18,7 +18,7 @@ extern "C" {
 #define ESP_RMAKER_DEF_ACTION_NAME "Keyboard Layer"
 #define ESP_RMAKER_DEF_LIGHT_MODE_NAME "Light Mode"
 #define ESP_RMAKER_DEF_MODE_NAME     "Mode"
-static const char *keyboard_action_list[] = {"1.VOLUME UP/DOWN", "2.PAGE UP/DOWN", "3.CTRL + C/V", "4.PREVIOUS/NEXT"};
+static const char *keyboard_action_list[] = {"1.VOLUME UP/DOWN", "2.UP/DOWN", "3.PLAY/NEXT", "4.MOUSE UP/DOWN"};
 static const char *light_mode_list[] = {"1.Constant", "2.Breathing", "3.Blink", "4.Heatmap"};
 /**
  * @brief RainMaker device initialization parameters structure

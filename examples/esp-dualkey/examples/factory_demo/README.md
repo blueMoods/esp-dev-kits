@@ -122,6 +122,8 @@ The project supports the following configuration options (configured through `id
 
 3. Build and flash:
    
+   Switch to the **left** position to enter Bluetooth Keyboard Mode.
+
    ```bash
    idf.py flash monitor
    ```

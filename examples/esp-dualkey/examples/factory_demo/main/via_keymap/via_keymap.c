@@ -32,10 +32,10 @@ static const uint16_t keymaps_default[VIA_MAX_LAYERS][VIA_MATRIX_ROWS][VIA_MATRI
         {KC_KB_VOLUME_UP, KC_KB_VOLUME_DOWN},
     },
     [1] = {
-        {KC_PAGE_UP, KC_PAGE_DOWN},
+        {KC_UP, KC_DOWN},
     },
     [2] = {
-        {LCTL(HID_KEY_C),  LCTL(HID_KEY_V)},
+        {KC_MEDIA_PLAY_PAUSE,  KC_MEDIA_NEXT_TRACK},
     },
     [3] = {
         {KC_MS_WH_UP, KC_MS_WH_DOWN},
